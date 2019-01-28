@@ -1,7 +1,8 @@
 ##### Tuesday February 5
-
-
-###### In Class:
+* Discuss Reading
+* Watch + Discuss - Ways of Seeing, John Berger
+*
+*
 
 
 ***
