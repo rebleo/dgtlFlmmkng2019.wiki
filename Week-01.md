@@ -2,7 +2,7 @@
 * Intro to Course, Class & Instructor
 * Student Past Experiences and Goals 
 * Review Syllabus
-* Persistence of Vision: Intro to the Camera Arts
+* Persistence of Vision: Intro to Film
 
 ###### In Class:
 * Setup Github + Vimeo Accounts
