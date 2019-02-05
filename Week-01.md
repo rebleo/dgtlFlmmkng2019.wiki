@@ -11,6 +11,7 @@ Exercise: Posting a link and image to the Wiki.
 ***
 ##### Resources:
 ###### Assignment:
+* Watch: [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972
 * Read: [Silent Film Returns - on Social Media](https://www.nytimes.com/2017/09/13/movies/silent-film-youtube-videos.html) - Amanda Hess, 2017. Be prepared to discuss the reading in class next week. 
 * If you have one, bring your DSLR w/ SD card to class next week.
 * If you do not have a DSLR - **buy an SD card** + bring it to class next week!
