@@ -1,4 +1,5 @@
-##### Tuesday April 2
+##### Tuesday April 30
+* No Class April 23 - Spring Break
 
 ###### In Class:
 
