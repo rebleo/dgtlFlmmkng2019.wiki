@@ -1,4 +1,4 @@
-##### Tuesday January 29
+##### Tuesday February 4
 * Intro to Course, Class & Instructor
 * Student Past Experiences and Goals 
 * Review Syllabus
