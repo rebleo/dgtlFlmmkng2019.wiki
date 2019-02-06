@@ -18,3 +18,4 @@ Exercise: Posting a link and image to the Wiki.
 * If you do not have a DSLR - **buy an SD card** + bring it to class next week!
 
 ###### Student Work:
+* Rebecca - [My Great Title for my Film](http://www.google.com)
