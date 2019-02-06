@@ -1,6 +1,5 @@
 ##### Tuesday February 4
 * Intro to Course, Class & Instructor
-* Student Past Experiences and Goals 
 * Review Syllabus
 * Persistence of Vision: Intro to Film
 
@@ -10,7 +9,6 @@
 Exercise: Posting a link and image to the Wiki.
 
 ***
-##### Resources:
 ###### Assignment:
 * Watch: [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972
 * Read: [Silent Film Returns - on Social Media](https://www.nytimes.com/2017/09/13/movies/silent-film-youtube-videos.html) - Amanda Hess, 2017. Be prepared to discuss the reading in class next week. 
