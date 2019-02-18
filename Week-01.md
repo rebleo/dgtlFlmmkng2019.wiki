@@ -19,4 +19,4 @@ Exercise: Posting a link and image to the Wiki.
 ###### Student Work:
 * Rebecca - [My Great Title for my Film](http://www.google.com)
 * Melisa- [Rebel Without a Cause](https://dilmen-filmmaking.tumblr.com/post/182891105849/rebel-without-a-cause-1955-dir-nicholas-ray)
-*Benjamin - [Jessica Jones Season 1, Ep. 1] (https://medium.com/@benjaminfalbo/this-scene-from-jessica-jones-season-1-on-netflix-has-a-particularly-great-shot-that-not-only-1cec782760a8)
+* Benjamin - [Jessica Jones Season 1, Ep. 1] (https://medium.com/@benjaminfalbo/this-scene-from-jessica-jones-season-1-on-netflix-has-a-particularly-great-shot-that-not-only-1cec782760a8)
