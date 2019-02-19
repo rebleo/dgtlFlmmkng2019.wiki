@@ -4,7 +4,7 @@
 * Discuss Framing the Editing Assignment
 * Intro to the DSLR
 * Making Video w/ a DSLR
-
+* Intro to Adobe Premiere
 
 ***
 ##### Resources:
