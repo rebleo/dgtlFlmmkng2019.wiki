@@ -22,3 +22,4 @@ Exercise: Posting a link and image to the Wiki.
 * Benjamin - [Jessica Jones Season 1, Ep. 1] (https://medium.com/@benjaminfalbo/this-scene-from-jessica-jones-season-1-on-netflix-has-a-particularly-great-shot-that-not-only-1cec782760a8)
 * Marlene - [Sense 8 SE1 EP3] (https://lovemoboeve.tumblr.com/post/182903507725/sense-8-smart-money-is-on-the-skinny-bitch)
 * Jordany - [Her] (https://jiturbide.tumblr.com/post/182904389819/her-2013-samantha-leads-theo-through-a-carnival)
+* Celina - [Pulp Fiction] (https://celina.video.blog/?p=13)
