@@ -19,9 +19,9 @@ Exercise: Posting a link and image to the Wiki.
 ###### Student Work:
 * Rebecca - [My Great Title for my Film](http://www.google.com)
 * Melisa- [Rebel Without a Cause](https://dilmen-filmmaking.tumblr.com/post/182891105849/rebel-without-a-cause-1955-dir-nicholas-ray)
-* Benjamin - [Jessica Jones Season 1, Ep. 1] (https://medium.com/@benjaminfalbo/this-scene-from-jessica-jones-season-1-on-netflix-has-a-particularly-great-shot-that-not-only-1cec782760a8)
+* Benjamin - [Jessica Jones Season 1, Ep. 1](https://medium.com/@benjaminfalbo/this-scene-from-jessica-jones-season-1-on-netflix-has-a-particularly-great-shot-that-not-only-1cec782760a8)
 * Marlene - [Sense 8 SE1 EP3] (https://lovemoboeve.tumblr.com/post/182903507725/sense-8-smart-money-is-on-the-skinny-bitch)
-* Jordany - [Her] (https://jiturbide.tumblr.com/post/182904389819/her-2013-samantha-leads-theo-through-a-carnival)
+* Jordany - [Her](https://jiturbide.tumblr.com/post/182904389819/her-2013-samantha-leads-theo-through-a-carnival)
 * Celina - [Pulp Fiction] (https://celina.video.blog/?p=13)
 * Helen - [Train to Busan](https://helen0117.tumblr.com/post/182905615681/train-to-busanframe-to-frame-narrative-when-he)
 * Marleah - [The Fosters] (https://medium.com/@midesruisseaux/assignment-1-7f8db2590888)
