@@ -1,7 +1,8 @@
 ##### Tuesday February 19 - No Class Tuesday February 12 - Lincoln's Birthday
 * Discuss Reading - Amanda Hess + John Berger
 * Discuss Framing the Editing Assignment
-* Making Video w/ a DSLR
+* Intro to Making Video w/ a DSLR
+* Exercise: Shooting w/ a DSLR 
 * Intro to Adobe Premiere
 
 ***
