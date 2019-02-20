@@ -8,6 +8,7 @@
 ***
 ##### Resources:
 * [Class Notes](https://github.com/rebleo/dgtlFlmmkng2019/blob/master/week02.pdf)
+* [Klapper Digital Imaging Lab](http://artdept.qc.cuny.edu/klapper-digital-printing-lab/)
 * [Nikon 3200 Manual](http://cdn-10.nikon-cdn.com/pdf/manuals/dslr/D3200_EN.pdf)
 * [Depth of Field + Lens Equivlents](https://vimeo.com/152218675)
 * [Frame Rate vs. Shutter Speed](https://vimeo.com/blog/post/frame-rate-vs-shutter-speed-setting-the-record-str)
