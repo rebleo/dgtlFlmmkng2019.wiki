@@ -1,8 +1,8 @@
 ##### Tuesday February 26
 * Look at editing annotations
-* Importing, Editing + Exporting w/ Adobe Premiere
-* Set up Vimeo accounts
-
+* Demo Importing, Editing + Exporting w/ Adobe Premiere
+* Work on Project 1 - Video Collage
+* Critique Project 1
 
 ***
 ##### Resources:
