@@ -24,4 +24,4 @@
 * If we didn't look at [your frame annotation hw](https://github.com/rebleo/dgtlFlmmkng2019/wiki/Week-01#assignment) from last week - please [post a link to yours below](https://github.com/rebleo/dgtlFlmmkng2019/wiki/Week-02#hw-1---annotating-editing). 
 
 ###### HW 1 - Annotating Editing:
-*Dimitri: [Jacob's Ladder (1990)](https://barbamitso.tumblr.com/post/183076056223/digital-filmmaking-at-queens-college-assignment)
+* Dimitri: [Jacob's Ladder (1990)](https://barbamitso.tumblr.com/post/183076056223/digital-filmmaking-at-queens-college-assignment)
