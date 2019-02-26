@@ -25,3 +25,4 @@ Exercise: Posting a link and image to the Wiki.
 * Celina - [Pulp Fiction](https://celina.video.blog/2019/02/26/pulp-fiction/)
 * Helen - [Train to Busan](https://helen0117.tumblr.com/post/182905615681/train-to-busanframe-to-frame-narrative-when-he)
 * Marleah - [The Fosters] (https://medium.com/@midesruisseaux/assignment-1-7f8db2590888)
+* Tony - [Oldboy, Sushi](https://medium.com/@tony.ogata.public/oldboy-restaurant-scene-867233248107)
