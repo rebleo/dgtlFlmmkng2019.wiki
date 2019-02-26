@@ -1,7 +1,7 @@
 ##### Tuesday February 26
 * Look at editing annotations
 * Demo Importing, Editing + Exporting w/ Adobe Premiere
-* Work on Project 1 - Video Collage
+* Project Studio: Work on 3 (or more) Channel Video
 * Critique Project 1
 
 ***
