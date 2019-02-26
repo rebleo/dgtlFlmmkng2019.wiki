@@ -1,12 +1,12 @@
 ##### Tuesday February 26
-
-
-###### In Class:
+* Look at editing annotations
+* Importing, Editing + Exporting w/ Adobe Premiere
+* Set up Vimeo accounts
 
 
 ***
 ##### Resources:
 ###### Assignment:
-  * 
+* 
 
 ###### Student Work:
