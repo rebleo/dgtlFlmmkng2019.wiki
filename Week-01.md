@@ -25,4 +25,4 @@ Exercise: Posting a link and image to the Wiki.
 * Celina - [Pulp Fiction](https://celina.video.blog/2019/02/26/pulp-fiction/)
 * Helen - [Train to Busan](https://helen0117.tumblr.com/post/182905615681/train-to-busanframe-to-frame-narrative-when-he)
 * Marleah - [The Fosters] (https://medium.com/@midesruisseaux/assignment-1-7f8db2590888)
-* Dimitri - [Jacob's Ladder (1990)] (tumblr link here)
+* Dimitri - [Jacob's Ladder (1990)] (https://embed.tumblr.com/embed/post/O4HTEXTnhnWqqHz40Bafvw/183076056223" data-did="2543a9350d703434586f0fb22a971097c5e9b9b7"><a href="https://barbamitso.tumblr.com/post/183076056223/digital-filmmaking-at-queens-college-assignment">https://barbamitso.tumblr.com/post/183076056223/digital-filmmaking-at-queens-college-assignment</a></div>  <script async src="https://assets.tumblr.com/post.js"></script>)
