@@ -1,7 +1,7 @@
 ##### Tuesday March 5
 * Discuss Readings
-* Screening: Continuity + Narrative Editing
-* Screening: Hitchcock's Editing Techniques
+* Screening: Intro to Narrative Filmmaking - Scripting, Continuity + Shooting for the Edit
+* Screening: Hitchcock + Classic Narrative Editing Techniques
 * Studio: Narrative Editing w/ the Lynda Tutorial
 
 ***
