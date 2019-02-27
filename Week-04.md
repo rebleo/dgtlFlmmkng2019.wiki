@@ -2,7 +2,7 @@
 * Discuss Readings
 * Screening: Continuity + Narrative Editing
 * Screening: Hitchcock's Editing Techniques
-* Work on Lynda Tutorial
+* Studio: Narrative Editing w/ the Lynda Tutorial
 
 ***
 ##### Resources:
