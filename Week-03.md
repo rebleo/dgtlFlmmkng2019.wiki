@@ -7,6 +7,8 @@
 
 ***
 ##### Resources:
+* [Class Notes](https://github.com/rebleo/dgtlFlmmkng2019/blob/master/week03.pdf)
+
 ###### Assignment:
 * 
 
