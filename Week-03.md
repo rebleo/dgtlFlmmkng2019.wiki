@@ -12,5 +12,7 @@
 ###### Assignment:
 * Read - [The Filmmaker's Eye - Principles of Composition + Technical Concepts](http://oldobjectsnewideas.com/ive/filmMakerEye1.pdf)
 * Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 1 - 20 (pages 1 - 12 in the pdf)
+* Sign up for Lynda.com via the [QC Lynda Portal](https://www.qc.cuny.edu/HR/Pages/Lynda.aspx)
+* 
 
 ###### Student Work:
