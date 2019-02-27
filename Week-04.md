@@ -13,6 +13,6 @@
   * [Chapter 3.5 - Detailed Dialogue Editing](https://www.lynda.com/Premiere-Pro-tutorials/Smoothing-dialogue/112420/118982-4.html?autoplay=true) 
 
 ###### Assignment:
-* Finish the above chapters from the Lynda Tutorial. Finish editing your own interpretation of the sample footage. You do not have to go past when the boss character leaves the room. Think about how to use the close ups, medium + long shots to maintain continuity.  
+* Finish going through the above chapters from the Lynda Tutorial. Finish editing your own interpretation of the sample footage. You do not have to go past when the boss character leaves the room. Think about how to use the close ups, medium + long shots to maintain continuity.  
 
 ###### Student Work:
