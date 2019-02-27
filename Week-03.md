@@ -10,6 +10,7 @@
 * [Class Notes](https://github.com/rebleo/dgtlFlmmkng2019/blob/master/week03.pdf)
 
 ###### Assignment:
-* 
+* Read - [The Filmmaker's Eye - Chapter 1](http://oldobjectsnewideas.com/ive/filmMakerEye1.pdf)
+* Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 1 - 20 (pages 1 - 12 in the pdf)
 
 ###### Student Work:
