@@ -2,7 +2,7 @@
 * Look at editing annotations
 * Eisenstein, Jaffa + Montage
 * Demo Importing, Editing + Exporting w/ Adobe Premiere
-* Project Studio: Work on 3 (or more) Channel Video
+* Project Studio: Work on 3 Channel (Montage) Video
 * Critique Project 1
 
 ***
