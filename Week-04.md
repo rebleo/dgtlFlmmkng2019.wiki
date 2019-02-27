@@ -1,6 +1,7 @@
 ##### Tuesday March 5
-* Discuss Readings
+* Critique 1 - continued: Helen, Joseph, Melisa, Nate, Yael, + Yvette's montage projects
 * Screening: Intro to Narrative Filmmaking - Scripting, Continuity + Shooting for the Edit
+* Discuss Readings
 * Screening: Hitchcock + Classic Narrative Editing Techniques
 * Studio: Narrative Editing w/ the Lynda Tutorial
 
