@@ -1,16 +1,10 @@
-* Misbah
 * Jiayi
-* Marleah Isabel
+* Marleah
 * Melisa
-* Benjamin
-* Isaac
+* Ben
 * Jordany
-* Yvette Himielaine
 * Grace
-* Dhara
-* Yael
-* Joseph
-* Nathaniel
+* Nate
 * Marlene
 * Dimitri
 * Celina
