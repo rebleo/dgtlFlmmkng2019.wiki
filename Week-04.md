@@ -15,6 +15,6 @@
 
 ###### Assignment:
 * Read - [In the Blink of an Eye](http://oldobjectsnewideas.com/ive/Murch_Blink.pdf) Walter Murch, p 21 - 72 (pdf pages 20-38). **Come to class prepared to discuss the readings**.
-* Finish going through the above chapters from the Lynda Tutorial. Finish editing your own interpretation of the sample footage. You do not have to go past when the boss character leaves the room. Think about how to use the close ups, medium + long shots to maintain continuity.  
+* Finish going through the above chapters from the Lynda Tutorial. Finish editing your own interpretation of the sample footage. You do not have to go past when the boss character leaves the room. Think about how to use the close ups, medium + long shots to maintain continuity. Come to class next week w/ your edit on a flash drive ready to show + discuss in class.   
 
 ###### Student Work:
