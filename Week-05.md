@@ -1,12 +1,8 @@
 ##### Tuesday March 12
-
-
-###### In Class:
+* Look at + Discuss Coffee Edits
 
 
 ***
 ##### Resources:
 ###### Assignment:
   * 
-
-###### Student Work:
