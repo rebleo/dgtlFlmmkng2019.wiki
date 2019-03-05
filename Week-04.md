@@ -1,8 +1,8 @@
 ##### Tuesday March 5
 * Critique 1 - continued: Helen, Melisa + Nate's montage projects
-* Screening: Intro to Narrative Filmmaking - Scripting, Continuity + Shooting for the Edit
+* Screening: Narrative Filmmaking - Scripting, Continuity + Shooting for the Edit
 * Discuss Readings
-* Screening: Hitchcock + Classic Narrative Editing Techniques
+* Screening: Hitchcock's Classic Narrative Editing Techniques
 * Studio: Narrative Editing w/ the Lynda Tutorial
 
 ***
