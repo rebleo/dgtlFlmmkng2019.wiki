@@ -7,6 +7,7 @@
 
 ***
 ##### Resources:
+* [Class Notes](https://github.com/rebleo/dgtlFlmmkng2019/blob/master/week04.pdf)
 * Lynda
   * [Importing Card Based Media](https://www.lynda.com/Premiere-Pro-tutorials/Importing-card-based-media/585268/619842-4.html?autoplay=true)
   * [Making Subclips](https://www.lynda.com/Premiere-Pro-tutorials/Playing-marking-subclipping-shots-prepare-editing/585268/619846-4.html)
