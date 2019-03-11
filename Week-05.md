@@ -1,5 +1,6 @@
 ##### Tuesday March 12
-* Look at + Discuss Coffee Edits
+* Discuss Murch Reading
+* Critique Coffee Edits
 * Screening: Cinematography + Visual Systems
 
 
