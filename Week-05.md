@@ -7,6 +7,8 @@
 
 
 ***
-##### Resources:
+###### Resources:
+* [3 point lighting](https://vimeo.com/4386572)
+
 ###### Assignment:
   * 
