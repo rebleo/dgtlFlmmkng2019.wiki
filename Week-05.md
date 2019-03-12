@@ -2,6 +2,7 @@
 * Discuss Murch Reading
 * Critique Coffee Edits
 * Screening: Cinematography + Visual Systems
+* Demo - 3 point Lighting
 
 
 
