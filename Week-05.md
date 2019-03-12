@@ -1,10 +1,9 @@
 ##### Tuesday March 12
 * Discuss Murch Reading
 * Critique Coffee Edits
-* Screening: Cinematography + Visual Systems
+* Screening: Cinematography 
 * Demo - 3 point Lighting
-
-
+* Screening - Visual Systems
 
 ***
 ###### Resources:
