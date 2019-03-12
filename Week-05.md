@@ -9,6 +9,7 @@
 ***
 ###### Resources:
 * [3 point lighting](https://vimeo.com/4386572)
+* [Focusing + Depth of Field](https://vimeo.com/152218675)
 
 ###### Assignment:
   * 
