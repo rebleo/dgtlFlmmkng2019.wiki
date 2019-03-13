@@ -22,7 +22,7 @@ You can choose from:
 5. Come to class next week w/ your storyboards to discuss + footage to edit.
 
 ###### Resources:
-* I found the films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films via a pay portal (Netflix, Hulu, etc) - watch them there. 
+* I found the films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films via a pay portal (I know Strangers... is on Netflix) - watch them there. 
   * [Psycho](https://vimeo.com/231413951)
   * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
 * [3 point lighting](https://vimeo.com/4386572)
