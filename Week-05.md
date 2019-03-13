@@ -14,16 +14,16 @@ You can choose from:
 * [The shower scene from Pscyho](https://www.youtube.com/watch?v=atjhOhH-V3E)
 * A narrative scene of your choosing but you have to get an okay from me (which means emailing me NOW).
 
-###### Resources:
-* I found the feature length films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films vi
-  * [Psycho](https://vimeo.com/231413951)
-  * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
-* [3 point lighting](https://vimeo.com/4386572)
-* [Focusing + Depth of Field](https://vimeo.com/152218675)
-
 ###### Assignment: 
 1. Watch THE ENTIRE film you are going to recreate.
 2. Find the scene online + annotate the scene shot by shot. Take notes, and/or screenshots 
 3. Create a storyboard + shooting script. 
 4. Start shooting 
 5. Come to class next week w/ your storyboards to discuss + footage to edit.
+
+###### Resources:
+* I found the feature length films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films vi
+  * [Psycho](https://vimeo.com/231413951)
+  * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
+* [3 point lighting](https://vimeo.com/4386572)
+* [Focusing + Depth of Field](https://vimeo.com/152218675)
