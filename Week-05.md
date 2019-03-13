@@ -9,8 +9,9 @@
 ###### Resources:
 * [3 point lighting](https://vimeo.com/4386572)
 * [Focusing + Depth of Field](https://vimeo.com/152218675)
-* [Psycho](https://vimeo.com/231413951)
-* [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
+* I found the feature length films free online. I haven't watched them so no promises that they are not cut up, truncated or otherwise not in their original form. 
+  * [Psycho](https://vimeo.com/231413951)
+  * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
 
 ###### Project 2:
 Your next project is to recreate a sequence from a film shot by shot. It will be due in class on March 26. 
@@ -20,7 +21,7 @@ You can choose from:
 * A narrative scene of your choosing but you have to get an okay from me (which means emailing me NOW).
 
 ###### Assignment:
-This week: 
+Work on the above. This week: 
 1. Watch the film you are going to recreate.
 2. Find the scene online + annotate the scene shot by shot. Take notes, and/or screenshots 
 3. Create a storyboard + shooting script. 
