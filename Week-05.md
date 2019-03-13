@@ -6,12 +6,6 @@
 * Screening - Visual Systems
 
 ***
-###### Resources:
-* [3 point lighting](https://vimeo.com/4386572)
-* [Focusing + Depth of Field](https://vimeo.com/152218675)
-* I found the feature length films free online. I haven't watched them so no promises that they are not cut up, truncated or otherwise not in their original form. 
-  * [Psycho](https://vimeo.com/231413951)
-  * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
 
 ###### Project 2:
 Your next project is to recreate a sequence from a film shot by shot. It will be due in class on March 26. 
@@ -19,6 +13,13 @@ You can choose from:
 * [Opening sequence from Hitchcock’s Strangers on a Train](https://www.youtube.com/watch?v=vC3P5A_rwAQ)
 * [The shower scene from Pscyho](https://www.youtube.com/watch?v=atjhOhH-V3E)
 * A narrative scene of your choosing but you have to get an okay from me (which means emailing me NOW).
+
+###### Resources:
+* I found the feature length films free online. I haven't looked at these in depth, so no promises that they are not cut up, truncated or otherwise not in their original form. If you have access to the films vi
+  * [Psycho](https://vimeo.com/231413951)
+  * [Strangers on Train](https://www.dailymotion.com/video/x6cihr6)
+* [3 point lighting](https://vimeo.com/4386572)
+* [Focusing + Depth of Field](https://vimeo.com/152218675)
 
 ###### Assignment: 
 1. Watch THE ENTIRE film you are going to recreate.
