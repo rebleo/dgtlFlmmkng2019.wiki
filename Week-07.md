@@ -1,12 +1,6 @@
 ##### Tuesday March 26
-
-
-###### In Class:
+Project 3 Critique
 
 
 ***
-##### Resources:
-###### Assignment:
-  * 
 
-###### Student Work:
