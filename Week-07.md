@@ -1,6 +1,6 @@
 ##### Tuesday March 26
-Project 3 Critique
-
+* Look at footage and project 3 process
+* Studio: editing project 3
 
 ***
 
