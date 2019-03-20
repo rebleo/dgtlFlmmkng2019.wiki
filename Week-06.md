@@ -5,7 +5,7 @@
 
 ***
 ###### Project 2:
-Your next project is to recreate a sequence from a film shot by shot. It will be due in class on March 26. 
+Your next project is to recreate a sequence from a film shot by shot. It will be due in class on April 1. 
 You can choose from:
 * [Opening sequence from Hitchcock’s Strangers on a Train](https://www.youtube.com/watch?v=vC3P5A_rwAQ)
 * [The shower scene from Pscyho](https://www.youtube.com/watch?v=atjhOhH-V3E)
