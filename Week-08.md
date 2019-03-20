@@ -1,12 +1,5 @@
-##### Tuesday April 30
-* No Class April 23 - Spring Break
+##### Tuesday April 1
+* Project 3 Hitchcock Remake Critique
 
-###### In Class:
-
-
-***
-##### Resources:
-###### Assignment:
-  * 
 
 ###### Student Work:
