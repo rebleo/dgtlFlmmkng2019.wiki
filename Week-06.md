@@ -1,7 +1,7 @@
 ##### Tuesday March 19
 * Look at Remaining Coffee Edits
 * Discuss + Look at in process project footage
-* Screening: Documentary Practice
+* [Screening: Documentary Practice](https://github.com/rebleo/dgtlFlmmkng2019/blob/master/week06.pdf)
 
 ***
 ###### Project 2:
