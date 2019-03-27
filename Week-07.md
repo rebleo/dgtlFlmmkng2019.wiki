@@ -3,7 +3,7 @@
 * Studio: editing remake project
 
 ***
-***
+
 ###### Project 2 Is Due Next Week!
 Your next project is to recreate a sequence from a film shot by shot. It will be due in class on April 1. 
 You can choose from:
