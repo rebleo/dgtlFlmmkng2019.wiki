@@ -2,5 +2,8 @@
 * Project 3 Hitchcock Remake Critique
 * Screening: Film as Design Object
 
+###### HW:
+* Come to class next week with your final project ideas. Create a storyboard + shooting script. Be prepared to talk about your project with the rest of the class. Start shooting if you can. 
+
 ###### Hitchcock Projects:
 * Melisa [Hitchcock Remake Project](https://vimeo.com/327852492)
