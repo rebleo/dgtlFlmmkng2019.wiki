@@ -1,1 +1,1 @@
-#### Tuesday 
+#### Tuesday May 7
