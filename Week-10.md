@@ -1,7 +1,7 @@
 ##### Tuesday April 16
 * Project Status Update + Screening
 * Demo: Melisa Shows Us Making Titles in Premiere
-* Special Effects
+* Screening: Special Effects
 * Intro to AE
 * Final Project Studio
 
