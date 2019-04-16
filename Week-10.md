@@ -2,7 +2,7 @@
 * Project Status Update + Screening
 * Screening: Special Effects
 * Demo: Melisa Shows Us Making Titles in Premiere
-* Review: fades in premiere
+* More effect controls in premiere
 * Final Project Studio
 
 ##### Final Project Process
