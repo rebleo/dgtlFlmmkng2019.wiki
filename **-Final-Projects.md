@@ -2,7 +2,7 @@
 * Marleah
 * Melisa
 * Ben https://vimeo.com/337397797
-* Jordany
+* Jordany https://vimeo.com/337011323
 * Grace
 * Nate
 * Marlene
