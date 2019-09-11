@@ -12,7 +12,7 @@ Exercise: Posting a link and image to the Wiki.
 ###### Assignment:
 * Watch: [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972
 * Read: [Silent Film Returns - on Social Media](https://www.nytimes.com/2017/09/13/movies/silent-film-youtube-videos.html) - Amanda Hess, 2017. Be prepared to discuss the reading in class next week. 
-* Do: While watching a NARRATIVE piece of tv/film this week, sop + notice the editing + camera movements. Take screen shots of a particular moment FRAME BY FRAME. Upload to a blog in sequence + [post a link by your name below](https://github.com/rebleo/dgtlFlmmkng2019/wiki/Week-01#student-work). 
+* Do: While watching a NARRATIVE piece of tv/film this week, stop + notice the editing + camera movements. Take screen shots of a particular moment FRAME BY FRAME. Upload to a blog in sequence + [post a link by your name below](https://github.com/rebleo/dgtlFlmmkng2019/wiki/Week-01#student-work). 
 * If you have one, bring your DSLR w/ SD card to class next week.
 * If you do not have a DSLR - **buy an SD card** + bring it to class next week!
 
